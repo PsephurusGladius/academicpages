@@ -1,20 +1,26 @@
-﻿---
+---
 permalink: /
 title: "Dexun Zhang"
-author_profile: true
+layout: luost-home
 redirect_from:
   - /about/
   - /about.html
 ---
 
-## Interests {#interests}
+<section class="card border-0 shadow-sm" aria-labelledby="interests">
+<div class="card-body p-4">
+<h2 class="h4" id="interests">Interests</h2>
 
 <div class="research-interests">
   <p>My research interests lie broadly in <strong>control, optimization, and learning</strong>, especially in the structural questions that arise in these areas and the mathematics behind them. I am interested in how the structure and dynamics of a system shape its behavior, and how a better understanding of them can inform the way we model and interact with the system. More generally, I am drawn to the gap between our theoretical descriptions of a system and what it actually does, and to how theoretical understanding can remain meaningful in practice.</p>
 </div>
 
-## Education {#education}
+</div>
+</section>
 
+<section class="card border-0 shadow-sm mt-3" aria-labelledby="education">
+<div class="card-body p-4">
+<h2 class="h4" id="education">Education</h2>
 <div class="cv-entry">
   <div class="cv-entry__main">
     <div class="cv-entry__title">B.Eng. in Automation</div>
@@ -24,8 +30,12 @@ redirect_from:
   <div class="cv-entry__date">Expected Jun. 2027</div>
 </div>
 
-## Awards {#awards}
+</div>
+</section>
 
+<section class="card border-0 shadow-sm mt-3" aria-labelledby="awards">
+<div class="card-body p-4">
+<h2 class="h4" id="awards">Awards</h2>
 <div class="cv-entry cv-entry--award">
   <div class="cv-entry__main">
     <div class="cv-entry__title">Comprehensive Excellence Scholarship</div>
@@ -50,12 +60,12 @@ redirect_from:
   <div class="cv-entry__date">Winter 2021</div>
 </div>
 
-## Publications {#publications}
+</div>
+</section>
 
-- No publications listed yet.
-
-## Services {#services}
-
+<section class="card border-0 shadow-sm mt-3" aria-labelledby="services">
+<div class="card-body p-4">
+<h2 class="h4" id="services">Services</h2>
 <details class="cv-expand cv-expand--dated">
   <summary class="cv-expand__summary">
     <span class="cv-expand__main">
@@ -120,3 +130,5 @@ redirect_from:
     </ul>
   </div>
 </details>
+</div>
+</section>
