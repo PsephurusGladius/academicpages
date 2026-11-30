@@ -1,9 +1,31 @@
 primary_name: Dexun Zhang
 navbar_name: Dexun Zhang
 positions:
-  - name: "Undergraduate, Department of Automation"
+  - name: Undergraduate
+  - name: Department of Automation
   - name: Tsinghua University
 location: "Beijing, China"
 portrait_url: /images/profile.png
 email: zdx23@mails.tsinghua.edu.cn
 github: PsephurusGladius
+
+education:
+  - name: Tsinghua University
+    logo: /images/tsinghua-emblem.jpg
+    position: B.Eng. in Automation
+    minor: Minor in Mathematics
+    date: Expected Jun. 2027
+
+awards:
+  - name: Academic Excellence Scholarship
+    organization: Tsinghua University
+    date: "2025–2026"
+  - name: Comprehensive Excellence Scholarship
+    organization: Tsinghua University
+    date: "2024–2025"
+  - name: Comprehensive Excellence Scholarship
+    organization: Tsinghua University
+    date: "2023–2024"
+  - name: First Prize, National Olympiad in Informatics in Provinces (NOIP)
+    organization: China Computer Federation (CCF)
+    date: Winter 2021

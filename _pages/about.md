@@ -18,54 +18,7 @@ redirect_from:
 </div>
 </section>
 
-<section class="card border-0 shadow-sm mt-3" aria-labelledby="education">
-<div class="card-body p-4">
-<h2 class="h4" id="education">Education</h2>
-<div class="cv-entry">
-  <div class="cv-entry__main">
-    <div class="cv-entry__title">B.Eng. in Automation</div>
-    <div class="cv-entry__extra">Minor in Mathematics</div>
-    <div class="cv-entry__org">Tsinghua University</div>
-  </div>
-  <div class="cv-entry__date">Expected Jun. 2027</div>
-</div>
-
-</div>
-</section>
-
-<section class="card border-0 shadow-sm mt-3" aria-labelledby="awards">
-<div class="card-body p-4">
-<h2 class="h4" id="awards">Awards</h2>
-<div class="cv-entry cv-entry--award">
-  <div class="cv-entry__main">
-    <div class="cv-entry__title">Comprehensive Excellence Scholarship</div>
-    <div class="cv-entry__org">Tsinghua University</div>
-  </div>
-  <div class="cv-entry__date">2023 -- 2024</div>
-</div>
-
-<div class="cv-entry cv-entry--award">
-  <div class="cv-entry__main">
-    <div class="cv-entry__title">Comprehensive Excellence Scholarship</div>
-    <div class="cv-entry__org">Tsinghua University</div>
-  </div>
-  <div class="cv-entry__date">2024 -- 2025</div>
-</div>
-
-<div class="cv-entry cv-entry--award">
-  <div class="cv-entry__main">
-    <div class="cv-entry__title">First Prize, National Olympiad in Informatics in Provinces (NOIP)</div>
-    <div class="cv-entry__org">China Computer Federation (CCF)</div>
-  </div>
-  <div class="cv-entry__date">Winter 2021</div>
-</div>
-
-</div>
-</section>
-
-<section class="card border-0 shadow-sm mt-3" aria-labelledby="services">
-<div class="card-body p-4">
-<h2 class="h4" id="services">Services</h2>
+{% capture services %}
 <details class="cv-expand cv-expand--dated">
   <summary class="cv-expand__summary">
     <span class="cv-expand__main">
@@ -130,5 +83,6 @@ redirect_from:
     </ul>
   </div>
 </details>
-</div>
-</section>
+{% endcapture %}
+
+{% include luost/experience_card.html services=services %}

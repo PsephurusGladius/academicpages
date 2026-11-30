@@ -1,0 +1,48 @@
+<div class="card border-0 shadow-sm mt-3">
+    <div class="card-body p-4">
+        <div class="row">
+            <section class="col-lg-4 mb-4 mb-lg-0" aria-labelledby="education">
+                <h2 class="h6 mb-3" id="education">Education</h2>
+                <ul class="list-unstyled mb-0">
+                    {% for item in site.data.profile.education %}
+                    <li class="media">
+                        {% if item.logo %}
+                        <img class="education-logo mr-2" src="{{ item.logo | relative_url }}" alt="">
+                        {% endif %}
+                        <div class="media-body">
+                            <div>{{ item.name | escape }}</div>
+                            <div class="small">
+                                <div>{{ item.position | escape }}</div>
+                                <div class="experience-line">
+                                    {% if item.minor %}<span>{{ item.minor | escape }}</span>{% endif %}
+                                    <em class="experience-date">{{ item.date | escape }}</em>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </section>
+            <section class="col-lg-4 mb-4 mb-lg-0" aria-labelledby="awards">
+                <h2 class="h6 mb-3" id="awards">Honors &amp; Awards</h2>
+                <ul class="small pl-3 mb-0">
+                    {% for item in site.data.profile.awards %}
+                    <li class="mb-2">
+                        <div class="experience-line">
+                            <span>{{ item.name | escape }}</span>
+                            <em class="experience-date">{{ item.date | escape }}</em>
+                        </div>
+                        <div class="text-muted">{{ item.organization | escape }}</div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </section>
+            <section class="col-lg-4" aria-labelledby="services">
+                <h2 class="h6 mb-3" id="services">Services</h2>
+                <div class="small">
+                    {{ include.services }}
+                </div>
+            </section>
+        </div>
+    </div>
+</div>

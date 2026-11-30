@@ -39,40 +39,50 @@ main h2[id] {
     margin-bottom: 0;
 }
 
-.cv-entry,
-.cv-expand__summary {
+.education-logo {
+    width: 3rem;
+    height: 3rem;
+    object-fit: cover;
+}
+
+.experience-line {
     display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 0.3rem 1rem;
     flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 0.5rem;
+}
+
+.experience-line > span {
+    flex: 1 1 9rem;
+}
+
+.experience-date {
+    margin-left: auto;
+    white-space: nowrap;
+}
+
+.cv-expand__summary {
+    display: block;
     padding-block: 0.55rem;
 }
 
-.cv-entry + .cv-entry,
 .cv-expand + .cv-expand {
     border-top: 1px solid #e9ecef;
 }
 
-.cv-entry__main,
 .cv-expand__main {
-    flex: 1 1 16rem;
+    display: block;
 }
 
-.cv-entry__title,
 .cv-expand__title {
     display: block;
     font-weight: 700;
 }
 
-.cv-entry__org,
 .cv-expand__org,
-.cv-entry__extra,
-.cv-entry__date,
 .cv-expand__date {
     display: block;
     color: #606971;
-    font-size: 0.9rem;
 }
 
 .cv-org-main,
