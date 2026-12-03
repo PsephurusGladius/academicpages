@@ -34,7 +34,7 @@ main h2[id] {
     scroll-margin-top: 5rem;
 }
 
-.research-interests p,
+.research-interests p:last-child,
 .cv-expand__content ul {
     margin-bottom: 0;
 }

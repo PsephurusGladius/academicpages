@@ -12,7 +12,8 @@ redirect_from:
 <h2 class="h4" id="interests">Interests</h2>
 
 <div class="research-interests">
-  <p>My research interests lie broadly in <strong>control, optimization, and learning</strong>, especially in the structural questions that arise in these areas and the mathematics behind them. I am interested in how the structure and dynamics of a system shape its behavior, and how a better understanding of them can inform the way we model and interact with the system. More generally, I am drawn to the gap between our theoretical descriptions of a system and what it actually does, and to how theoretical understanding can remain meaningful in practice.</p>
+  <p>My current research interests lie primarily in <strong>data-driven control</strong> and <strong>optimal experimental design</strong>, with a particular focus on the relationship between information acquisition and the achievement of ultimate objectives in decision-making. When our knowledge of a system is incomplete, decisions can serve both to exploit existing information in pursuit of an objective and to explore the system for new information relevant to that objective. I am interested in the theoretical and practical questions arising from this interplay between exploration and exploitation in control, as well as how practical problems can motivate further developments in control theory.</p>
+  <p>More broadly, I am interested in <strong>decision-making under uncertainty and its mathematical foundations.</strong></p>
 </div>
 
 </div>
